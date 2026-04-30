@@ -1,6 +1,6 @@
 <div align="center">
   <!-- languages -->
-  <div style="display: flex;  align-items: flex-end;">
+  <div style="display: flex; justify-content: center; align-items: flex-end;">
     <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" height="65" />
     <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
     <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />

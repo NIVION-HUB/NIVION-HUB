@@ -25,9 +25,10 @@
 </a>
 <a href="mailto:nivionhub@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-232323?style=for-the-badge&logo=gmail&logoColor=DE322D" alt="Email" />
+<!-- 
 </a>
 <img src="https://komarev.com/ghpvc/?username=NIVION-HUB&color=DE322D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-
+-->
 </div>
 
 ---
